@@ -1,0 +1,19 @@
+{
+  "name": "Anandham Business Club",
+  "short_name": "Anandham BC",
+  "description": "Business networking club for entrepreneurs, professionals and creators under 35 in Chennai.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF9F5",
+  "theme_color": "#051329",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "./favicon.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
